@@ -13,13 +13,28 @@
 ## Plataforma de Inteligência Cardíaca Total
 
 ---
-👨‍🎓 Integrantes do Grupo
-Nome	RM	GitHub
-Rodrigo Mastropietro	RM560081	@rmpietro
-Gustavo Valtrick	RM559575	@gustavo-valtrick
-Iago Cotta	RM559655	@Iago-Cotta
-Pedro Scofield	RM560589	@shyproust
-Tiago de Andrade Bastos	RM560467	@tiagobastos87
+
+## 👨‍🎓 Integrantes do Grupo
+
+| Nome                        | RM       | GitHub                                                   |
+| --------------------------- | -------- | -------------------------------------------------------- |
+| **Rodrigo Mastropietro**    | RM560081 | [@rmpietro](https://github.com/rmpietro)                 |
+| **Gustavo Valtrick**        | RM559575 | [@gustavo-valtrick](https://github.com/gustavo-valtrick) |
+| **Iago Cotta**              | RM559655 | [@Iago-Cotta](https://github.com/Iago-Cotta)             |
+| **Pedro Scofield**          | RM560589 | [@shyproust](https://github.com/shyproust)               |
+| **Tiago de Andrade Bastos** | RM560467 | [@tiagobastos87](https://github.com/tiagobastos87)       |
+
+---
+
+## 👩‍🏫 Professores
+
+### Tutor
+
+- **Leonardo Ruiz Orabona** - Tutor do projeto
+
+### Coordenador
+
+- **André Godoi** - Coordenador do curso
 
 ---
 ## 👩🏻‍💻 Sobre este Repositório
