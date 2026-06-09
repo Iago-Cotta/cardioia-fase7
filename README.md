@@ -13,7 +13,15 @@
 ## Plataforma de Inteligência Cardíaca Total
 
 ---
+👨‍🎓 Integrantes do Grupo
+Nome	RM	GitHub
+Rodrigo Mastropietro	RM560081	@rmpietro
+Gustavo Valtrick	RM559575	@gustavo-valtrick
+Iago Cotta	RM559655	@Iago-Cotta
+Pedro Scofield	RM560589	@shyproust
+Tiago de Andrade Bastos	RM560467	@tiagobastos87
 
+---
 ## 👩🏻‍💻 Sobre este Repositório
 
 Este repositório contém a entrega da **Fase 7 do projeto CardioIA**, desenvolvida no contexto da Graduação ON em Inteligência Artificial da FIAP.
