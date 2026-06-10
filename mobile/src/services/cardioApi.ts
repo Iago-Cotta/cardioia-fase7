@@ -11,7 +11,7 @@ export type DadosCardiacos = {
   timestamp: string;
 };
 
-const API_URL = 'https://cardioia-backend.onrender.com';
+const API_URL = 'https://web-production-922b1.up.railway.app';
 
 export async function buscarDashboard(): Promise<DadosCardiacos> {
   const response = await fetch(`${API_URL}/api/dashboard`);
