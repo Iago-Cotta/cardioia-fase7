@@ -8,7 +8,7 @@ export type DadosCardiacos = {
   timestamp: string;
 };
 
-const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL || "https://web-production-922b1.up.railway.app";
 
 export async function buscarDashboardCardiaco(): Promise<DadosCardiacos> {
   const response = await fetch(`${API_URL}/api/dashboard`);
