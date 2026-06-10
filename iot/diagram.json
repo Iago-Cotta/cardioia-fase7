@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "author": "CardioIA FIAP",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {
+        "env": "micropython-20260406-v1.28.0"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -100,
+      "left": 230,
+      "attrs": {
+        "temperature": "38.2",
+        "humidity": "62"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 210,
+      "left": 250,
+      "attrs": {
+        "color": "blue",
+        "label": "Simular BPM",
+        "xray": "1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledWifi",
+      "top": -100,
+      "left": -170,
+      "attrs": {
+        "color": "blue",
+        "label": "WiFi"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledBaixo",
+      "top": -30,
+      "left": -170,
+      "attrs": {
+        "color": "green",
+        "label": "Risco Baixo"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledModerado",
+      "top": 40,
+      "left": -170,
+      "attrs": {
+        "color": "yellow",
+        "label": "Risco Moderado"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledAlto",
+      "top": 110,
+      "left": -170,
+      "attrs": {
+        "color": "red",
+        "label": "Risco Alto"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rWifi",
+      "top": -50,
+      "left": -90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rBaixo",
+      "top": 20,
+      "left": -90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rModerado",
+      "top": 90,
+      "left": -90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rAlto",
+      "top": 160,
+      "left": -90,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "esp:3V3",
+      "dht1:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.2",
+      "dht1:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:15",
+      "dht1:SDA",
+      "green",
+      []
+    ],
+    [
+      "esp:2",
+      "btn1:2.l",
+      "blue",
+      []
+    ],
+    [
+      "esp:GND.2",
+      "btn1:1.l",
+      "black",
+      []
+    ],
+    [
+      "esp:16",
+      "rWifi:1",
+      "blue",
+      []
+    ],
+    [
+      "rWifi:2",
+      "ledWifi:A",
+      "blue",
+      []
+    ],
+    [
+      "ledWifi:C",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esp:17",
+      "rBaixo:1",
+      "green",
+      []
+    ],
+    [
+      "rBaixo:2",
+      "ledBaixo:A",
+      "green",
+      []
+    ],
+    [
+      "ledBaixo:C",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esp:18",
+      "rModerado:1",
+      "yellow",
+      []
+    ],
+    [
+      "rModerado:2",
+      "ledModerado:A",
+      "yellow",
+      []
+    ],
+    [
+      "ledModerado:C",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esp:19",
+      "rAlto:1",
+      "red",
+      []
+    ],
+    [
+      "rAlto:2",
+      "ledAlto:A",
+      "red",
+      []
+    ],
+    [
+      "ledAlto:C",
+      "esp:GND.2",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {},
+  "serialMonitor": {
+    "display": "always",
+    "collapse": false,
+    "convertEol": false,
+    "newline": "lf"
+  }
+}
