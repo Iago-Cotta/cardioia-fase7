@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "CardioIA",
+    "slug": "cardioia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0b1023"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0b1023"
+      },
+      "package": "br.com.fiap.cardioia"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.com.fiap.cardioia"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ea9f4270-335b-468c-9685-8bd5c2771e63"
+      }
+    },
+    "owner": "iagocotta"
+  }
+}
